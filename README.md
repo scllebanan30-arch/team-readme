@@ -1,6 +1,6 @@
 # PhenWen
 ## About
-This repository is for our branching and merge conflict activity.
+This repository is for our Computer Science course in Cesium instructed by our honorable sir Kyle 
 ## Members
 | Name                  | Role      | Username     | Profile Link                         |
 |  ----------------     | ------    | ----         | ---------                            |
