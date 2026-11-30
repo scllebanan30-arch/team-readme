@@ -1,4 +1,11 @@
 # PhenWen
+## Table Of Contents
+- [About](##About)
+- [Members](##Members)
+- [Contact](##Contact)
+- [Learning Goals](##Learning-Goals)
+- [Tools We Use](##Tools-We-Use)
+- [Meeting Schedule](##Meeting-Schedule)
 ## About
 This repository contains the FA4 project assigned by Sir Kyle, completed by Group PhenWen, a team of Grade 9 students.
 ## Members
@@ -6,7 +13,7 @@ This repository contains the FA4 project assigned by Sir Kyle, completed by Grou
 |  ----------------     | ------    | ----         | ---------                            |
 | Steewen Colin Lebanan | Student A | Scllebanan30 | https://github.com/scllebanan30-arch | 
 | Stephen Villanueva    | Student B | Zillua.py    | https://github.com/Zillua-py         |
-## Tools We Use with a bulleted list of at least 3 tools or apps
+## Tools We Use
 - Vs Code
 - Github
 - Google
