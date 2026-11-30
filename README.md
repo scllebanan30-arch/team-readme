@@ -7,7 +7,7 @@
 - [Tools We Use](##Tools-We-Use)
 - [Meeting Schedule](##Meeting-Schedule)
 ## About
-This repository contains the FA4 project assigned by Sir Kyle, completed by Group PhenWen, a team of Grade 9 students.
+This Repository is for our Computer Science course in Cesium instructed upon our Honorable sir Kyle
 ## Members
 | Name                  | Role      | Username     | Profile Link                         |
 |  ----------------     | ------    | ----         | ---------                            |
