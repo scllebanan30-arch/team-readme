@@ -1,6 +1,6 @@
 # PhenWen
 ## About
-This repository is for our branching and merge conflict activity.
+We Are team PhenWen, and we are grade 9 scholars
 ## Members
 | Name                  | Role      | Username     | Profile Link                         |
 |  ----------------     | ------    | ----         | ---------                            |
