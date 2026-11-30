@@ -6,10 +6,16 @@ This repository is for our branching and merge conflict activity.
 |  ----------------     | ------    | ----         | ---------                            |
 | Steewen Colin Lebanan | Student A | Scllebanan30 | https://github.com/scllebanan30-arch | 
 | Stephen Villanueva    | Student B | Zillua.py    | https://github.com/Zillua-py         |
-
+## Meeting Schedule
+| Days          | Times |
+|  ------------ | ----- |
+|  Saturday     | Once  |
+|   Sunday      | Twice |
+|   Monday      | Twice |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
 - Coding "efficiently"
 - Get along with Stoewen
 - Develop systems
+
